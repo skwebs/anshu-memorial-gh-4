@@ -16,7 +16,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // ===== HAMBURGER MENU =====
   const hamburger = document.querySelector('.hamburger');
   const mobileNav = document.querySelector('.mobile-nav');
-  const navbar    = document.querySelector('.navbar');
+  // navbar already declared above — reused here
 
   function openMenu() {
     hamburger.classList.add('open');
